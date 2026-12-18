@@ -1,136 +1,487 @@
 :root {
-    --realm-red: #ff0000;
-    --realm-bg: #0b0b0b;
-    --realm-card: #161616;
-    --gold: #ffd700;
+  --realm-red: #ff1e1e;
+  --realm-red-dark: #cc1414;
+  --realm-bg: #0b0b0b;
+  --realm-surface: #121212;
+  --realm-card: #161616;
+  --realm-border: #262626;
+  --cyan: #00ccff;
+  --gold: #ffd700;
+  --text: #f8fafc;
+  --muted: #9ca3af;
+  --dim: #6b7280;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-    background-color: var(--realm-bg);
-    color: white;
-    font-family: 'Inter', 'Segoe UI', sans-serif;
-    scroll-behavior: smooth;
-    margin: 0;
-    padding: 0;
-    overflow-x: hidden;
+  margin: 0;
+  background-color: var(--realm-bg);
+  color: var(--text);
+  font-family: "Inter", "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
 }
 
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Navbar (Faithful dark + crisp red bottom border, subtle blur) */
 .navbar {
-    background-color: rgba(22, 22, 22, 0.95);
-    border-bottom: 1px solid var(--realm-red);
-    backdrop-filter: blur(10px);
-    z-index: 1000;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: rgba(16, 16, 16, 0.88);
+  border-bottom: 1px solid var(--realm-red);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
 }
 
-/* Discord Button Style */
-.discord-btn {
-    background-color: #5865F2;
-    padding: 8px 15px;
-    border-radius: 5px;
-    font-weight: bold;
-    font-size: 0.9rem;
-    transition: 0.3s;
-}
-.discord-btn:hover {
-    background-color: #4752C4;
-    transform: scale(1.05);
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 64px;
+  gap: 16px;
 }
 
-.hero-section {
-    padding: 120px 0 60px 0;
-    background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.9)), url('https://i.ibb.co/q6mbzfy/fdora-realm-os-boot-logo.png');
-    background-size: cover;
-    background-position: center;
+.navbar-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+  font-size: 1.15rem;
+  letter-spacing: 0.04em;
 }
 
-.btn-realm {
-    background-color: var(--realm-red);
-    color: white;
-    border-radius: 6px;
-    padding: 14px 35px;
-    font-weight: 600;
-    text-decoration: none;
-    border: none;
-    transition: 0.3s ease;
-    display: inline-block;
-}
-
-.btn-realm:hover {
-    background-color: #cc0000;
-    box-shadow: 0 0 30px rgba(255, 0, 0, 0.4);
-    transform: translateY(-2px);
-    color: white;
-}
-
-.stats-bar {
-    background: #111;
-    border-top: 1px solid #222;
-    border-bottom: 1px solid #222;
-    padding: 30px 0;
-}
-
-.stat-item { border-right: 1px solid #333; }
-.stat-item:last-child { border-right: none; }
-.stat-label { font-size: 0.75rem; color: #666; text-transform: uppercase; letter-spacing: 1px; }
-.stat-value { font-weight: bold; color: #eee; font-size: 1.1rem; }
-
-.feature-card {
-    background-color: var(--realm-card);
-    border: 1px solid #222;
-    padding: 40px;
-    border-radius: 12px;
-    transition: 0.3s;
-    height: 100%;
-}
-.feature-card:hover {
-    border-color: var(--realm-red);
-    transform: translateY(-5px);
+.navbar-brand img {
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
 }
 
 .neon-text {
-    color: var(--realm-red);
-    text-shadow: 0 0 15px rgba(255, 0, 0, 0.3);
+  color: var(--realm-red);
+  text-shadow: 0 0 20px rgba(255, 30, 30, 0.35);
 }
 
-/* Hall of Fame Styling */
-.hall-of-fame-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 25px;
-    margin-top: 50px;
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
 }
 
-.founder-card {
-    grid-column: 1 / -1;
-    background: linear-gradient(145deg, #1a1a1a, #111);
-    border: 1px solid var(--gold) !important;
-    box-shadow: 0 0 40px rgba(255, 215, 0, 0.15);
-    text-align: center;
+.nav-link {
+  color: #cbd5e1;
+  transition: color 0.2s ease;
 }
 
-.contributor-card {
-    background: rgba(255, 255, 255, 0.03);
-    border: 1px dashed #333;
-    padding: 30px;
-    border-radius: 12px;
-    text-align: center;
-    transition: 0.4s;
+.nav-link:hover {
+  color: #ffffff;
 }
-.contributor-card:hover {
-    border: 1px solid var(--gold);
-    background: rgba(255, 215, 0, 0.02);
+
+.nav-link-gold {
+  color: var(--gold);
+}
+
+.nav-link-gold:hover {
+  color: #fde68a;
+}
+
+.discord-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background-color: #5865f2;
+  color: #ffffff;
+  padding: 8px 15px;
+  border-radius: 7px;
+  font-weight: 700;
+  font-size: 0.84rem;
+  text-transform: none;
+  letter-spacing: 0;
+  transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.discord-btn:hover {
+  background-color: #4752c4;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(88, 101, 242, 0.35);
+}
+
+/* Centered Hero Section */
+.hero-section {
+  position: relative;
+  padding: 112px 0 84px;
+  text-align: center;
+  background:
+    radial-gradient(ellipse 65% 55% at 50% 0%, rgba(255, 30, 30, 0.16) 0%, transparent 72%),
+    linear-gradient(180deg, #0b0b0b 0%, #0e0e0e 100%);
+  overflow: hidden;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 14px;
+  border-radius: 999px;
+  background: rgba(255, 30, 30, 0.1);
+  border: 1px solid rgba(255, 30, 30, 0.32);
+  color: #fca5a5;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 22px;
+}
+
+.hero-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: var(--realm-red);
+  box-shadow: 0 0 10px var(--realm-red);
+}
+
+.hero-title {
+  margin: 0 0 20px;
+  font-size: clamp(2.6rem, 6vw, 4.4rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+}
+
+.hero-lead {
+  max-width: 680px;
+  margin: 0 auto 38px;
+  color: var(--muted);
+  font-size: 1.15rem;
+}
+
+.hero-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.btn-realm {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: var(--realm-red);
+  color: #ffffff;
+  border-radius: 8px;
+  padding: 13px 28px;
+  font-weight: 700;
+  font-size: 0.96rem;
+  letter-spacing: 0.02em;
+  border: 1px solid var(--realm-red);
+  transition: background-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.btn-realm:hover {
+  background-color: var(--realm-red-dark);
+  box-shadow: 0 0 28px rgba(255, 30, 30, 0.42);
+  transform: translateY(-2px);
+}
+
+.btn-outline-red {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: rgba(255, 30, 30, 0.06);
+  color: #fca5a5;
+  border: 1px solid rgba(255, 30, 30, 0.45);
+  border-radius: 8px;
+  padding: 13px 26px;
+  font-weight: 700;
+  font-size: 0.96rem;
+  letter-spacing: 0.02em;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-outline-red:hover {
+  background-color: rgba(255, 30, 30, 0.16);
+  border-color: var(--realm-red);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.btn-outline-dark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: #141414;
+  color: #e5e7eb;
+  border: 1px solid #333333;
+  border-radius: 8px;
+  padding: 13px 24px;
+  font-weight: 600;
+  font-size: 0.96rem;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-outline-dark:hover {
+  background-color: #1f1f1f;
+  border-color: #525252;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.stats-badge-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+/* Stats Bar */
+.stats-bar {
+  background: #111111;
+  border-top: 1px solid #222222;
+  border-bottom: 1px solid #222222;
+  padding: 28px 0;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  text-align: center;
+}
+
+.stat-item {
+  padding: 6px 14px;
+  border-right: 1px solid #2a2a2a;
+}
+
+.stat-item:last-child {
+  border-right: none;
+}
+
+.stat-label {
+  font-size: 0.74rem;
+  color: var(--dim);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 4px;
+}
+
+.stat-value {
+  font-weight: 700;
+  color: #f3f4f6;
+  font-size: 1.08rem;
+}
+
+/* Feature / Protocol Cards */
+.section {
+  padding: 64px 0;
+}
+
+.feature-card {
+  background-color: var(--realm-card);
+  border: 1px solid var(--realm-border);
+  padding: 40px;
+  border-radius: 14px;
+  transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.feature-card:hover {
+  border-color: rgba(255, 30, 30, 0.55);
+  transform: translateY(-3px);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
+}
+
+.protocol-grid {
+  display: grid;
+  grid-template-columns: 1.35fr 0.85fr;
+  gap: 28px;
+  align-items: center;
+}
+
+.protocol-title {
+  margin: 0 0 14px;
+  font-size: 1.9rem;
+  font-weight: 800;
+}
+
+.cyan-text {
+  color: var(--cyan);
+}
+
+.protocol-box {
+  padding: 26px;
+  border-radius: 12px;
+  background-color: #101216;
+  border: 1px solid rgba(0, 204, 255, 0.4);
+  text-align: center;
+}
+
+.protocol-box h4 {
+  margin: 0 0 14px;
+  color: var(--cyan);
+  font-size: 1.2rem;
+}
+
+.btn-outline-cyan {
+  display: inline-flex;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 18px;
+  border-radius: 8px;
+  border: 1px solid var(--cyan);
+  color: var(--cyan);
+  font-weight: 700;
+  font-size: 0.92rem;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-outline-cyan:hover {
+  background-color: var(--cyan);
+  color: #07090e;
+}
+
+/* Highlights Row (Light touch honoring original card feel) */
+.highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 24px;
+}
+
+.mini-card {
+  padding: 28px;
+}
+
+.mini-card h3 {
+  margin: 0 0 8px;
+  font-size: 1.12rem;
+  font-weight: 700;
+}
+
+.mini-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.93rem;
+}
+
+/* Contributor Precinct */
+.section-center {
+  text-align: center;
+  margin-bottom: 36px;
 }
 
 .gold-text {
-    color: var(--gold);
-    font-weight: bold;
-    letter-spacing: 2px;
-    text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
 }
 
+.founder-card {
+  background: linear-gradient(145deg, #1a1a1a, #111111);
+  border: 1px solid rgba(255, 215, 0, 0.72);
+  box-shadow: 0 0 40px rgba(255, 215, 0, 0.12);
+  text-align: center;
+  padding: 44px 36px;
+  border-radius: 14px;
+}
+
+.founder-card:hover {
+  border-color: var(--gold);
+}
+
+.founder-name {
+  margin: 10px 0 14px;
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.founder-desc {
+  max-width: 700px;
+  margin: 0 auto;
+  color: var(--muted);
+}
+
+/* Footer */
 .footer {
-    padding: 80px 0;
-    background-color: #050505;
-    border-top: 1px solid #111;
-    margin-top: 50px;
+  padding: 56px 0;
+  background-color: #060606;
+  border-top: 1px solid #171717;
+  margin-top: 40px;
+  text-align: center;
+}
+
+.footer-kicker {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+  margin: 0 0 8px;
+}
+
+.footer-copy {
+  margin: 0 0 16px;
+  color: var(--dim);
+  font-size: 0.88rem;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.footer-links a:hover {
+  color: var(--realm-red);
+}
+
+@media (max-width: 860px) {
+  .protocol-grid,
+  .highlights-grid {
+    grid-template-columns: 1fr;
+  }
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+  .stat-item {
+    border-right: none;
+  }
+  .nav-link {
+    display: none;
+  }
 }
