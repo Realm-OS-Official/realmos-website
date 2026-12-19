@@ -1,0 +1,32 @@
+Architectures: amd64 all
+Codename: stable
+Components: main
+Date: Sat, 19 Dec 2026 14:32:04 +0000
+Description: Official RealmOS 1.2 APT Repository
+Label: RealmOS
+Origin: RealmOS
+Suite: stable
+MD5Sum:
+ e576743a7778a2dc563f309e3a5c95b5              191 Release
+ 45c252fd270857a60e4e767b5a5fe49d             3653 main/binary-all/Packages
+ 0f7fce13516ec97f7a2500efb111286a             1120 main/binary-all/Packages.gz
+ 45c252fd270857a60e4e767b5a5fe49d             3653 main/binary-amd64/Packages
+ 0f7fce13516ec97f7a2500efb111286a             1120 main/binary-amd64/Packages.gz
+SHA1:
+ 03012210b62decf0aafef3e20772509e168cceb9              191 Release
+ a043c7ae224c2f4f107ef208b12e9e60818318c7             3653 main/binary-all/Packages
+ 1beab905c3be3df0d966914af69ad19feeeb2cc2             1120 main/binary-all/Packages.gz
+ a043c7ae224c2f4f107ef208b12e9e60818318c7             3653 main/binary-amd64/Packages
+ 1beab905c3be3df0d966914af69ad19feeeb2cc2             1120 main/binary-amd64/Packages.gz
+SHA256:
+ 11e4ed16107883a612f1695e1fb51502d6d75bc1a115b473daec27f247988c76              191 Release
+ f1dac2375bf693139c11efc2600e88d064bbe76f1efd7ba8bd0a6e1aab7667a0             3653 main/binary-all/Packages
+ 72edc308090e585da4ae398431a7196ff5657ec73b70fc89d0ca7ef7152ab5f4             1120 main/binary-all/Packages.gz
+ f1dac2375bf693139c11efc2600e88d064bbe76f1efd7ba8bd0a6e1aab7667a0             3653 main/binary-amd64/Packages
+ 72edc308090e585da4ae398431a7196ff5657ec73b70fc89d0ca7ef7152ab5f4             1120 main/binary-amd64/Packages.gz
+SHA512:
+ bde0dad6aea28b1ebffa5d97dd3bff08714d5facdd1a28002ebfbf2574328bce4733d98cbf4ef1b771e6133a93599f267573e6e42188d7d7bc6e7adf2846b473              191 Release
+ 8f8664539fa9b08195be4c39cfafa1bcfb91e7aa9bc219800926bf5ed37f0e7085ff79796e2c564fcf8fd89f65626d56daa6e47c6650656de2ade119fc1c3b11             3653 main/binary-all/Packages
+ 955663c578fe05e1b1935f8d858b2f15411b35aade584d18fd6a0a7a933f225638ec3b6952fa13c2158f79ca40f194f8348ab3da27397430aa55cff6558648fb             1120 main/binary-all/Packages.gz
+ 8f8664539fa9b08195be4c39cfafa1bcfb91e7aa9bc219800926bf5ed37f0e7085ff79796e2c564fcf8fd89f65626d56daa6e47c6650656de2ade119fc1c3b11             3653 main/binary-amd64/Packages
+ 955663c578fe05e1b1935f8d858b2f15411b35aade584d18fd6a0a7a933f225638ec3b6952fa13c2158f79ca40f194f8348ab3da27397430aa55cff6558648fb             1120 main/binary-amd64/Packages.gz
