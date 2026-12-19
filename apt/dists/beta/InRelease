@@ -4,46 +4,46 @@ Hash: SHA512
 Architectures: amd64 all
 Codename: beta
 Components: main
-Date: Sat, 19 Dec 2026 21:43:47 +0000
+Date: Sat, 19 Dec 2026 22:02:08 +0000
 Description: RealmOS (beta) APT Repository
 Label: RealmOS
 Origin: RealmOS
 Suite: beta
 MD5Sum:
- a54b797aea1a940cacac8668a0c06246              181 Release
- 0a2e6d2158292585b2be4f8b8507232c             6612 main/binary-all/Packages
- 08aea81a61a7a31d3624cdb9020523ec             1549 main/binary-all/Packages.gz
- 0a2e6d2158292585b2be4f8b8507232c             6612 main/binary-amd64/Packages
- 08aea81a61a7a31d3624cdb9020523ec             1549 main/binary-amd64/Packages.gz
+ 57e8b78344bb6316644d3cfbd57c27f0              181 Release
+ f2a26ac38a70876d81bbb763886f49b4             7381 main/binary-all/Packages
+ 7bf164ea33bcdc7770e65de2e517c11e             1660 main/binary-all/Packages.gz
+ f2a26ac38a70876d81bbb763886f49b4             7381 main/binary-amd64/Packages
+ 7bf164ea33bcdc7770e65de2e517c11e             1660 main/binary-amd64/Packages.gz
 SHA1:
- 4e066937a915c828ca1f7ef97a0c1060fb9de3b5              181 Release
- 100191519ad8d62648a9c6d2e21b84a24991144c             6612 main/binary-all/Packages
- 1d7393672e62fdb599c4bd91759304988c09ae09             1549 main/binary-all/Packages.gz
- 100191519ad8d62648a9c6d2e21b84a24991144c             6612 main/binary-amd64/Packages
- 1d7393672e62fdb599c4bd91759304988c09ae09             1549 main/binary-amd64/Packages.gz
+ e108a233058383a36085556ff72052d3f4f26842              181 Release
+ b66e191a558a019f60c6cd3a438bd10a8e41cab6             7381 main/binary-all/Packages
+ c203fdb0081f98052f0ea8865355969b84f979ac             1660 main/binary-all/Packages.gz
+ b66e191a558a019f60c6cd3a438bd10a8e41cab6             7381 main/binary-amd64/Packages
+ c203fdb0081f98052f0ea8865355969b84f979ac             1660 main/binary-amd64/Packages.gz
 SHA256:
- 61c0a1a7fd9ea8c7747b222198fbd89e74ba71360f92a88af678a63ad926eef5              181 Release
- bc1043a6f2f1baeffaed3130778fa202b6d3fe7b06b4f8afbb78acf9970855f9             6612 main/binary-all/Packages
- 6eb2991c2f546e011592cc794b805ac2003ecad3af9cb753f8113e09e6e2a39c             1549 main/binary-all/Packages.gz
- bc1043a6f2f1baeffaed3130778fa202b6d3fe7b06b4f8afbb78acf9970855f9             6612 main/binary-amd64/Packages
- 6eb2991c2f546e011592cc794b805ac2003ecad3af9cb753f8113e09e6e2a39c             1549 main/binary-amd64/Packages.gz
+ 6ee7f727628cecb94f677ecb2af4a5485f8387bbf2c6b5c210e7e306bbcf7613              181 Release
+ 4e8f6a6f5ce199031cd6efdc2d39e40234bfcb8ee49c06ab58ea8463a1d2c96d             7381 main/binary-all/Packages
+ f07770a4620ec32536c03dc31169a382f87fb7fcc45076b7ff9b8146cbc296a8             1660 main/binary-all/Packages.gz
+ 4e8f6a6f5ce199031cd6efdc2d39e40234bfcb8ee49c06ab58ea8463a1d2c96d             7381 main/binary-amd64/Packages
+ f07770a4620ec32536c03dc31169a382f87fb7fcc45076b7ff9b8146cbc296a8             1660 main/binary-amd64/Packages.gz
 SHA512:
- 9c4f89af1e2b4f49ad886b965997cc2287ce35fc316499a514903c5b729fbca80ed6a9ea3f177f05965c2e9ee0273146fb802da01b2c54ef2c5d7d49cfe03a82              181 Release
- 543f7150ab0c35ad31e4386d5ff5e4bd2080046a3743064b61acaec608605baba8d1e0a88e9f35b109d8a2934caba837cadf459198e432251685d711a82d19bf             6612 main/binary-all/Packages
- 7d2122fc249c5d268c301256c15828dfdb6d06074e4e677c9227588d3b55265bed4431dd9c68f302bfd35775175dc3cb4f5bf8bdbe98a1ccabb811c109f1c2fd             1549 main/binary-all/Packages.gz
- 543f7150ab0c35ad31e4386d5ff5e4bd2080046a3743064b61acaec608605baba8d1e0a88e9f35b109d8a2934caba837cadf459198e432251685d711a82d19bf             6612 main/binary-amd64/Packages
- 7d2122fc249c5d268c301256c15828dfdb6d06074e4e677c9227588d3b55265bed4431dd9c68f302bfd35775175dc3cb4f5bf8bdbe98a1ccabb811c109f1c2fd             1549 main/binary-amd64/Packages.gz
+ b3847ddbebdd51acca4f625f720ac8d7db9b617c266a590bb5f08e8b434fbc78fdc3cd48acad301e4c2d6f4ebffb9badf5c0eed196c0c0b91999628a57028004              181 Release
+ 9adc7933e4ac473477e6756ec8d3187ee2eadcc73fc50a12253f03464c7b4a5ff21aacbd2848b7b53d00801f3aa59e94ba03563192d6543802b93fc8f81ecd15             7381 main/binary-all/Packages
+ 1e602feb31164cf554b7b3105b39e808f57802f739f10b8e8c61d316414f888ccb8be1b7e94d6763f37b5b3e026d27c9050b860b2fddfe391f966c39127d1536             1660 main/binary-all/Packages.gz
+ 9adc7933e4ac473477e6756ec8d3187ee2eadcc73fc50a12253f03464c7b4a5ff21aacbd2848b7b53d00801f3aa59e94ba03563192d6543802b93fc8f81ecd15             7381 main/binary-amd64/Packages
+ 1e602feb31164cf554b7b3105b39e808f57802f739f10b8e8c61d316414f888ccb8be1b7e94d6763f37b5b3e026d27c9050b860b2fddfe391f966c39127d1536             1660 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQHRBAEBCgA7FiEE5QzMirQgl1SCBff40h50S1+r7o4FAmsm+pMdHHJlYWxtb3Mu
-b2ZmaWNpYWxAb3V0bG9vay5jb20ACgkQ0h50S1+r7o7IpAv/YDY1hv55Fn9h47UN
-9L0Lp+ZQ/x3/cxD5Jb8kTSsuBlmKuiYMrDkAlvJ83QXBzwyU1+Q6eAfaug7NA76c
-m02gURgrPbSL8GRME5lbAFjxbvbi17w8HY2SSBaw7z2tvWFppRcgwq9ZToqvCIw0
-AFLzmr9VnO9V4e5a25PFAvcO/7bPdVY2Nd5F0BjsOVhb1mPtv3B7FbH5rKK63+di
-tOAcKZkpYG0DdWycfKYIXdmFjhsTPUz86AG8Q6pPZFiBHtHNzRMucrsNj7eIWgnV
-otfAtsX2leBR3rDNarx+UQIZu36Hjic73Upc11VFKX3a5fQfBwlMxvua/F2EuQGU
-vB3auLMOA9tXvAAao068lv83Y2D0fveJqk+T6z6dqo4NwtJjHDjKd9+WVdcgkvJ4
-6P0g3+VkuiBaafvfrv+5HHE7Wh2xGixpyH1VJAEoLSupCXhworLmjbcnYwzQWr9/
-oR6ddXRWGV0xA22caPiYURQwIC/xfvQK78TvZFXVCNo7eWmW
-=cN0N
+iQHRBAEBCgA7FiEE5QzMirQgl1SCBff40h50S1+r7o4FAmsm/uAdHHJlYWxtb3Mu
+b2ZmaWNpYWxAb3V0bG9vay5jb20ACgkQ0h50S1+r7o783gwAnqe+pI4GWOCsH8Ix
+JeA0nP52IJ3o52rmNlJ8ahzy5zTWQF4oF/O8zqNY9pASV1n1Dg2NFyXAwwfh/9CF
+gto86vta4zEZnO+rx9BSCzU3D5jEv7goJuiNy6efGvli8EzLtqO5S7OtMbNeDhJR
+0lTjwv/aAZVU2pFC9ImoQQ9PTsJu8W+VDcMIC8da2FIpMZNiQZXtkRbGgsCYeU2B
+hxjeyCll9p4A4fhq1Nx3ifVxaod5iDAtMpcupBHt7VW5vKydxUKTbWpfaieJp03K
+s8YpxBstrS/wCtkgcKCSTnVCJAeSrpHWAUccX9Y+TeNnNegHZUJoRcQxxo1y0YLy
+/L1vbLIZQ+VUQd/uKiBuEahIKCAITABi01xYD50sDotXO3QAtAf4pt8SLH3qxcWK
+rIFxFtVxEyAuE4INCVMpsDE2+63mQkldR6g6BMlbdr55QF+IgFyGrQNl1IJbF/90
+hb4GXvgPeEcAXw7+rU3bo19uoflOdZ3GcraWhOSJMTASMgKZ
+=LLna
 -----END PGP SIGNATURE-----

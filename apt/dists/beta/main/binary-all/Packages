@@ -151,3 +151,20 @@ Description: RealmOS Desktop Layout & Theme Switcher
  Switch KDE Plasma 6 live between macOS 26 (Tahoe Liquid Glass),
  Windows 11, Windows 10, Classic RealmOS V1.0, and Material 3 (You).
 
+Package: realmos-appearance
+Version: 1.3.4
+Architecture: all
+Maintainer: Realm <realmos.official@outlook.com>
+Depends: python3 (>= 3.10), python3-pyqt6, python3-pil, qt6-style-kvantum, qdbus-qt6, libkf6config-bin, plasma-workspace
+Filename: pool/beta/main/r/realmos-appearance/realmos-appearance_1.3.4_all.deb
+Size: 134908
+MD5sum: c75257e27875955028ebb52ccd4833d3
+SHA1: aebe16acaa659688750022e4d487c9e575a70752
+SHA256: ffa4f2305af3c11aef108d2968ab7b47ee04767b32588d4ea9649948496cd174
+Section: utils
+Priority: optional
+Homepage: https://realm-os-official.github.io/realmos-website/
+Description: RealmOS Desktop Layout & Theme Switcher
+ Switch KDE Plasma 6 live between macOS 26 (Tahoe Liquid Glass),
+ Windows 11, Windows 10, Classic RealmOS V1.0, and Material 3 (You).
+
