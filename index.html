@@ -22,6 +22,7 @@
       </a>
 
       <div class="nav-menu">
+        <a class="nav-link" href="#updates">Updates Repo</a>
         <a class="nav-link" href="https://github.com/Realm-OS-Official/realmos-website/discussions" target="_blank" rel="noopener">Community</a>
         <a class="nav-link nav-link-gold" href="#halloffame">Contributors</a>
         <a class="nav-link" href="https://realm-os-official.github.io/AntiPilot-Website/" target="_blank" rel="noopener">AntiPilot</a>
@@ -115,6 +116,43 @@
         <div class="feature-card mini-card">
           <h3>1.2 Beta 2 &amp; AntiPilot</h3>
           <p>1.2 Beta 2 brings a native PyQt6 Realm System Suite, Material 3 &amp; macOS 26 layouts, Calamares installer, and <a href="https://realm-os-official.github.io/AntiPilot-Website/" target="_blank" rel="noopener" style="color:var(--cyan);font-weight:600;">AntiPilot</a> APT integration.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="updates" class="section" style="padding-top:16px;">
+    <div class="container">
+      <div class="feature-card">
+        <div class="protocol-grid">
+          <div>
+            <h2 class="protocol-title">App Updates <span class="cyan-text">Repository</span></h2>
+            <p style="color:var(--muted);margin:0;">
+              Running an older RealmOS version like <strong>v1.1</strong> or <strong>1.2 Beta</strong>? Add our signed APT repository to receive updates for <strong>RealmOS Appearance</strong> and <strong>Realm System Suite</strong> directly via <code>apt upgrade</code>. Separate <code>stable</code> and <code>beta</code> channels are auto-detected from your OS version.
+            </p>
+          </div>
+          <div class="protocol-box">
+            <h4>One-Command Auto Setup</h4>
+            <p style="color:var(--muted);font-size:0.86rem;margin:0 0 10px;">Detects <code>stable</code> (v1.1) or <code>beta</code> automatically:</p>
+            <pre class="code-block" style="text-align:left;margin-top:0;">curl -fsSL https://realm-os-official.github.io/realmos-website/apt/install-repo.sh | sudo bash</pre>
+          </div>
+        </div>
+
+        <div class="repo-grid">
+          <div class="feature-card mini-card" style="padding:22px;">
+            <span class="step-badge">Step 1 • Add Signing Key &amp; Repo (v1.1 Stable)</span>
+            <p style="margin-bottom:8px;">For <strong>RealmOS v1.1</strong> / Stable builds, import the archive key and enable the <code>stable</code> channel (replace <code>stable</code> with <code>beta</code> if you want Beta builds):</p>
+            <pre class="code-block">sudo install -d -m 0755 /usr/share/keyrings
+curl -fsSL https://realm-os-official.github.io/realmos-website/apt/realmos-archive-keyring.gpg | sudo tee /usr/share/keyrings/realmos-archive-keyring.gpg &gt;/dev/null
+echo "deb [arch=amd64 signed-by=/usr/share/keyrings/realmos-archive-keyring.gpg] https://realm-os-official.github.io/realmos-website/apt stable main" | sudo tee /etc/apt/sources.list.d/realmos.list</pre>
+          </div>
+          <div class="feature-card mini-card" style="padding:22px;">
+            <span class="step-badge">Step 2 • Install &amp; Update Apps</span>
+            <p style="margin-bottom:8px;">Refresh APT and install or upgrade RealmOS apps from the terminal (or use <strong>Realm Software Hub → System Updates</strong>):</p>
+            <pre class="code-block">sudo apt update
+sudo apt install -y realmos-appearance realm-system-suite
+sudo apt upgrade -y</pre>
+          </div>
         </div>
       </div>
     </div>
