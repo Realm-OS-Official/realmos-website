@@ -32,6 +32,23 @@ Description: Native Realm System Suite for RealmOS 1.2
  32 native PyQt6 system tools + categorized launcher hub built from scratch
  for RealmOS over standard Debian/KDE utilities.
 
+Package: realm-system-suite
+Version: 1.2.2
+Architecture: all
+Maintainer: Realm <realmos.official@outlook.com>
+Depends: python3 (>= 3.10), python3-pyqt6, pkexec, polkitd
+Filename: pool/main/r/realm-system-suite/realm-system-suite_1.2.2_all.deb
+Size: 29492
+MD5sum: e8183c57ad5df253dd96e386cc07d434
+SHA1: cd75b2ca9b2d524a5ae2c321f584953dd8bd6bb0
+SHA256: edbad1ddfb6c73baf594db929b7100f836869b4db1abee09865f521cf001a964
+Section: utils
+Priority: optional
+Homepage: https://realm-os-official.github.io/realmos-website/
+Description: Native Realm System Suite for RealmOS 1.2
+ 32 native PyQt6 system tools + categorized launcher hub built from scratch
+ for RealmOS over standard Debian/KDE utilities.
+
 Package: realmos-appearance
 Version: 1.2.0
 Architecture: all
@@ -76,6 +93,23 @@ Size: 12596
 MD5sum: 2092d59409d8924994db11fb3c2468bd
 SHA1: e5a41736a66b3030bf03318fc6333e6cd9aad9b0
 SHA256: 3bbf89c006607d33cb91393ebeba671039a987d8f7318226ac59ffe04976a1d2
+Section: utils
+Priority: optional
+Homepage: https://realm-os-official.github.io/realmos-website/
+Description: RealmOS Desktop Layout & Theme Switcher
+ Switch KDE Plasma 6 live between macOS 26 (Tahoe Liquid Glass),
+ Windows 11, Windows 10, Classic RealmOS V1.0, and Material 3 (You).
+
+Package: realmos-appearance
+Version: 1.3.2
+Architecture: all
+Maintainer: Realm <realmos.official@outlook.com>
+Depends: python3 (>= 3.10), python3-pyqt6, python3-pil, qt6-style-kvantum, qdbus-qt6, libkf6config-bin, plasma-workspace
+Filename: pool/main/r/realmos-appearance/realmos-appearance_1.3.2_all.deb
+Size: 12604
+MD5sum: b5ea5f42fb259f3a29d62d99a3c8def5
+SHA1: f3664f910be51eedb354bf097f5d84bbde19facf
+SHA256: 708f8c6a2b705f40979e65af9927e922ed6de2294d2de8f438c4ba9796814e2c
 Section: utils
 Priority: optional
 Homepage: https://realm-os-official.github.io/realmos-website/
