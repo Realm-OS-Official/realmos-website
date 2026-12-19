@@ -1,32 +1,32 @@
 Architectures: amd64 all
 Codename: beta
 Components: main
-Date: Sat, 19 Dec 2026 21:41:00 +0000
+Date: Sat, 19 Dec 2026 21:43:47 +0000
 Description: RealmOS (beta) APT Repository
 Label: RealmOS
 Origin: RealmOS
 Suite: beta
 MD5Sum:
- be5bacf1491c11fb59a7e3d7e69a1cd4              181 Release
+ a54b797aea1a940cacac8668a0c06246              181 Release
  0a2e6d2158292585b2be4f8b8507232c             6612 main/binary-all/Packages
- 9e2cc1eefe5fdaf7ec3c6f2e88a3776d             1549 main/binary-all/Packages.gz
+ 08aea81a61a7a31d3624cdb9020523ec             1549 main/binary-all/Packages.gz
  0a2e6d2158292585b2be4f8b8507232c             6612 main/binary-amd64/Packages
- 9e2cc1eefe5fdaf7ec3c6f2e88a3776d             1549 main/binary-amd64/Packages.gz
+ 08aea81a61a7a31d3624cdb9020523ec             1549 main/binary-amd64/Packages.gz
 SHA1:
- 89f6bb9b0b647ca4a4539ac2579f6c27b5569aa2              181 Release
+ 4e066937a915c828ca1f7ef97a0c1060fb9de3b5              181 Release
  100191519ad8d62648a9c6d2e21b84a24991144c             6612 main/binary-all/Packages
- c1631d590b1216d927762ecbc30a045fc460a91a             1549 main/binary-all/Packages.gz
+ 1d7393672e62fdb599c4bd91759304988c09ae09             1549 main/binary-all/Packages.gz
  100191519ad8d62648a9c6d2e21b84a24991144c             6612 main/binary-amd64/Packages
- c1631d590b1216d927762ecbc30a045fc460a91a             1549 main/binary-amd64/Packages.gz
+ 1d7393672e62fdb599c4bd91759304988c09ae09             1549 main/binary-amd64/Packages.gz
 SHA256:
- d0f8e5801ab1065ba12deeb35d2d902637e705fd506081ff60bdc7577a57683e              181 Release
+ 61c0a1a7fd9ea8c7747b222198fbd89e74ba71360f92a88af678a63ad926eef5              181 Release
  bc1043a6f2f1baeffaed3130778fa202b6d3fe7b06b4f8afbb78acf9970855f9             6612 main/binary-all/Packages
- 975f35fdb5fe9349e5fc812e46e171b6249640eed6cec37c5f8839b077343750             1549 main/binary-all/Packages.gz
+ 6eb2991c2f546e011592cc794b805ac2003ecad3af9cb753f8113e09e6e2a39c             1549 main/binary-all/Packages.gz
  bc1043a6f2f1baeffaed3130778fa202b6d3fe7b06b4f8afbb78acf9970855f9             6612 main/binary-amd64/Packages
- 975f35fdb5fe9349e5fc812e46e171b6249640eed6cec37c5f8839b077343750             1549 main/binary-amd64/Packages.gz
+ 6eb2991c2f546e011592cc794b805ac2003ecad3af9cb753f8113e09e6e2a39c             1549 main/binary-amd64/Packages.gz
 SHA512:
- 2a035c28656acfad72f6219f8a75afdceeffe5f9dc18f5702e96ca10a30478151366b09a4edaf71e35a0196734f1fedc4401588bf620c0891bac39c85fafaef9              181 Release
+ 9c4f89af1e2b4f49ad886b965997cc2287ce35fc316499a514903c5b729fbca80ed6a9ea3f177f05965c2e9ee0273146fb802da01b2c54ef2c5d7d49cfe03a82              181 Release
  543f7150ab0c35ad31e4386d5ff5e4bd2080046a3743064b61acaec608605baba8d1e0a88e9f35b109d8a2934caba837cadf459198e432251685d711a82d19bf             6612 main/binary-all/Packages
- 4526b8fc047ab388c62f0e98f96cc534ae9d4eedc63a52e3e4526834a43ca4bd44d4b7f6e3f0a0526f408f4b08f79d8006102f58eebd780854eebd74d4e98d5c             1549 main/binary-all/Packages.gz
+ 7d2122fc249c5d268c301256c15828dfdb6d06074e4e677c9227588d3b55265bed4431dd9c68f302bfd35775175dc3cb4f5bf8bdbe98a1ccabb811c109f1c2fd             1549 main/binary-all/Packages.gz
  543f7150ab0c35ad31e4386d5ff5e4bd2080046a3743064b61acaec608605baba8d1e0a88e9f35b109d8a2934caba837cadf459198e432251685d711a82d19bf             6612 main/binary-amd64/Packages
- 4526b8fc047ab388c62f0e98f96cc534ae9d4eedc63a52e3e4526834a43ca4bd44d4b7f6e3f0a0526f408f4b08f79d8006102f58eebd780854eebd74d4e98d5c             1549 main/binary-amd64/Packages.gz
+ 7d2122fc249c5d268c301256c15828dfdb6d06074e4e677c9227588d3b55265bed4431dd9c68f302bfd35775175dc3cb4f5bf8bdbe98a1ccabb811c109f1c2fd             1549 main/binary-amd64/Packages.gz
