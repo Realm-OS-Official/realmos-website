@@ -66,105 +66,38 @@ Description: Native Realm System Suite for RealmOS 1.2
  32 native PyQt6 system tools + categorized launcher hub built from scratch
  for RealmOS over standard Debian/KDE utilities.
 
-Package: realmos-appearance
-Version: 1.2.0
-Architecture: all
-Maintainer: Realm <realmos.official@outlook.com>
-Depends: python3 (>= 3.10), python3-pyqt6, qt6-style-kvantum, qdbus-qt6, libkf6config-bin, plasma-workspace
-Filename: pool/beta/main/r/realmos-appearance/realmos-appearance_1.2.0_all.deb
-Size: 9352
-MD5sum: 816a43e21d683187aebf370e2263b634
-SHA1: 9560bfa9b29cd230d6d075c164ab5b6c8f79a66c
-SHA256: 0b2c845ae9b1b0670d056f5032eb89959173ff1f7db0101ea645475628cebb19
-Section: utils
-Priority: optional
-Homepage: https://realm-os-official.github.io/realmos-website/
-Description: RealmOS Desktop Layout & Theme Switcher
- Switch KDE Plasma 6 live between macOS 26 (Tahoe Liquid Glass),
- Windows 11, Windows 10, and Classic RealmOS V1.0 layouts.
-
-Package: realmos-appearance
+Package: realm-system-suite
 Version: 1.3.0
 Architecture: all
 Maintainer: Realm <realmos.official@outlook.com>
-Depends: python3 (>= 3.10), python3-pyqt6, python3-pil, qt6-style-kvantum, qdbus-qt6, libkf6config-bin, plasma-workspace
-Filename: pool/beta/main/r/realmos-appearance/realmos-appearance_1.3.0_all.deb
-Size: 12024
-MD5sum: d1f8713206c9f781bf8edbfb2fd3d7bf
-SHA1: 493e9c0c0807f5ff4b332900e5884aba86aab0a8
-SHA256: 294546fdf849363274ca62621e37f34bd2ea0755152429ed9034e2890f00f7cd
+Depends: python3 (>= 3.10), python3-pyqt6, pkexec, polkitd
+Filename: pool/beta/main/r/realm-system-suite/realm-system-suite_1.3.0_all.deb
+Size: 28492
+MD5sum: d72001e7d07349ecb13f60012a6c345c
+SHA1: a4be3c184a4546c5ac14e305ccd626281bb195ce
+SHA256: 4ed55fb6aeffc6fdc232402dc24944e99960f078a3033b6917ba6a3451e4f596
 Section: utils
 Priority: optional
 Homepage: https://realm-os-official.github.io/realmos-website/
-Description: RealmOS Desktop Layout & Theme Switcher
- Switch KDE Plasma 6 live between macOS 26 (Tahoe Liquid Glass),
- Windows 11, Windows 10, Classic RealmOS V1.0, and Material 3 (You).
+Description: Native Realm System Suite for RealmOS 1.2
+ 32 native PyQt6 system tools + categorized launcher hub built from scratch
+ for RealmOS over standard Debian/KDE utilities.
 
-Package: realmos-appearance
-Version: 1.3.1
+Package: realmos-desktop
+Version: 1.0.0
 Architecture: all
 Maintainer: Realm <realmos.official@outlook.com>
-Depends: python3 (>= 3.10), python3-pyqt6, python3-pil, qt6-style-kvantum, qdbus-qt6, libkf6config-bin, plasma-workspace
-Filename: pool/beta/main/r/realmos-appearance/realmos-appearance_1.3.1_all.deb
-Size: 12596
-MD5sum: 2092d59409d8924994db11fb3c2468bd
-SHA1: e5a41736a66b3030bf03318fc6333e6cd9aad9b0
-SHA256: 3bbf89c006607d33cb91393ebeba671039a987d8f7318226ac59ffe04976a1d2
-Section: utils
+Depends: python3 (>= 3.10), qt6-style-kvantum, qdbus-qt6, libkf6config-bin, plasma-workspace, fonts-roboto-unhinted
+Filename: pool/beta/main/r/realmos-desktop/realmos-desktop_1.0.0_all.deb
+Size: 3432300
+MD5sum: 25d0527a768b509fe9a9fbbc844ee35b
+SHA1: 1d63ea173cc925bbd7c6f3546aa18d255bca52e7
+SHA256: 38340141d343786d0635f0537505bd47f041159272581b3216cdc76870a8378f
+Section: x11
 Priority: optional
 Homepage: https://realm-os-official.github.io/realmos-website/
-Description: RealmOS Desktop Layout & Theme Switcher
- Switch KDE Plasma 6 live between macOS 26 (Tahoe Liquid Glass),
- Windows 11, Windows 10, Classic RealmOS V1.0, and Material 3 (You).
-
-Package: realmos-appearance
-Version: 1.3.2
-Architecture: all
-Maintainer: Realm <realmos.official@outlook.com>
-Depends: python3 (>= 3.10), python3-pyqt6, python3-pil, qt6-style-kvantum, qdbus-qt6, libkf6config-bin, plasma-workspace
-Filename: pool/beta/main/r/realmos-appearance/realmos-appearance_1.3.2_all.deb
-Size: 12604
-MD5sum: b5ea5f42fb259f3a29d62d99a3c8def5
-SHA1: f3664f910be51eedb354bf097f5d84bbde19facf
-SHA256: 708f8c6a2b705f40979e65af9927e922ed6de2294d2de8f438c4ba9796814e2c
-Section: utils
-Priority: optional
-Homepage: https://realm-os-official.github.io/realmos-website/
-Description: RealmOS Desktop Layout & Theme Switcher
- Switch KDE Plasma 6 live between macOS 26 (Tahoe Liquid Glass),
- Windows 11, Windows 10, Classic RealmOS V1.0, and Material 3 (You).
-
-Package: realmos-appearance
-Version: 1.3.3
-Architecture: all
-Maintainer: Realm <realmos.official@outlook.com>
-Depends: python3 (>= 3.10), python3-pyqt6, python3-pil, qt6-style-kvantum, qdbus-qt6, libkf6config-bin, plasma-workspace
-Filename: pool/beta/main/r/realmos-appearance/realmos-appearance_1.3.3_all.deb
-Size: 12152
-MD5sum: be1eaece757ad0a6c996f2ddea64b957
-SHA1: 2c2a3909ca41b9c437eea92325e1584e235e7723
-SHA256: 8950e7ab23d5094594e6b8a148d40f83839a186a0d64a7201823ca1d1a623d36
-Section: utils
-Priority: optional
-Homepage: https://realm-os-official.github.io/realmos-website/
-Description: RealmOS Desktop Layout & Theme Switcher
- Switch KDE Plasma 6 live between macOS 26 (Tahoe Liquid Glass),
- Windows 11, Windows 10, Classic RealmOS V1.0, and Material 3 (You).
-
-Package: realmos-appearance
-Version: 1.3.4
-Architecture: all
-Maintainer: Realm <realmos.official@outlook.com>
-Depends: python3 (>= 3.10), python3-pyqt6, python3-pil, qt6-style-kvantum, qdbus-qt6, libkf6config-bin, plasma-workspace
-Filename: pool/beta/main/r/realmos-appearance/realmos-appearance_1.3.4_all.deb
-Size: 134908
-MD5sum: c75257e27875955028ebb52ccd4833d3
-SHA1: aebe16acaa659688750022e4d487c9e575a70752
-SHA256: ffa4f2305af3c11aef108d2968ab7b47ee04767b32588d4ea9649948496cd174
-Section: utils
-Priority: optional
-Homepage: https://realm-os-official.github.io/realmos-website/
-Description: RealmOS Desktop Layout & Theme Switcher
- Switch KDE Plasma 6 live between macOS 26 (Tahoe Liquid Glass),
- Windows 11, Windows 10, Classic RealmOS V1.0, and Material 3 (You).
+Description: RealmOS Unified Material 3 Desktop Theme (Kernora-based)
+ Single cohesive Material 3 desktop theme built on Kernora OS's HCT/CAM16
+ Material 3 generator (color schemes, Kvantum, Aurorae, Plasma, GTK, icons,
+ SDDM greeter) with RealmOS Start Menu branding and custom seed color support.
 

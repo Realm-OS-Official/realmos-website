@@ -19,4 +19,4 @@ cat > /etc/apt/sources.list.d/realmos.list <<LIST
 deb [arch=amd64 signed-by=/usr/share/keyrings/realmos-archive-keyring.gpg] https://realm-os-official.github.io/realmos-website/apt ${CHANNEL} main
 LIST
 apt-get update
-echo "RealmOS $CHANNEL APT repository added! Run: sudo apt install -y realmos-appearance realm-system-suite"
+echo "RealmOS $CHANNEL APT repository added! Run: sudo apt install -y realmos-desktop realm-system-suite"
